@@ -2,4 +2,4 @@ Welcome to the HTTPS in Local Network CG wiki! This wiki collects miscellaneous 
 
 ## Meetings
 
-- [October 25 Thursday, 2018 at TPAC 2018](Meetings/2018_October_25_F2F_TPAC)
+- [October 25 Thursday, 2018 at TPAC 2018](Meeting_2018_October_25_F2F_TPAC)
