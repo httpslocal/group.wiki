@@ -1,0 +1,22 @@
+# First F2F Meeting at TPAC 2018
+
+## General Information
+
+- About TPAC: see [W3C TPAC 2018 homepage](https://www.w3.org/2018/10/TPAC/)
+- Meeting room: Saint Clair 3B, Level 2 - Saint Clair
+- Date and Time: 15:30-17:30, October 25 Thursday, 2018
+
+## Agenda (TBD)
+
+If you have any proposal, suggestion, or comment, please feel free to submit it to [the GitHub issue on this meeting](https://github.com/httpslocal/group/issues/1).
+
+- 15:30-15:40: Welcome
+- 15:40-16:00: Recap on recent work: use cases and requirements [Presenter: Kajiwara-san ([@sylph01](https://github.com/sylph01))]
+- 16:00-17:00: Discussion on proposals [Presenters: Igarashi-san ([@igarashi50](https://github.com/igarashi50)), Ajitomi-san ([@dajiaji](https://github.com/dajiaji))]
+  - Brief summary of [META issues](https://github.com/httpslocal/proposals/issues?q=is%3Aissue+is%3Aopen+label%3Ameta)
+  - [proposals/issues/2](https://github.com/httpslocal/proposals/issues/2): A draft proposal for supporting local HTTPS communication by Daisuke Ajitomi ([@dajiaji](https://github.com/dajiaji))
+  - Other proposals are to be added here
+- 17:00-17:10: Planning
+- 17:10-17:15: Wrap-up
+- 17:15-17:25: AOB
+- 17:25-17:30: Closing
