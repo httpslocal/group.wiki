@@ -1,10 +1,20 @@
-# First F2F Meeting at TPAC 2018
+# First #httpslocal F2F Meeting at TPAC 2018
 
 ## General Information
 
 - About TPAC: see [W3C TPAC 2018 homepage](https://www.w3.org/2018/10/TPAC/)
 - Meeting room: Saint Clair 3B, Level 2 - Saint Clair
 - Date and Time: 15:30-17:30, October 25 Thursday, 2018
+
+## Logistics
+
+- Chair: Tatsuya Igarashi ([@igarashi50](https://github.com/igarashi50)), Daisuke Ajitomi ([@dajiaji](https://github.com/dajiaji))
+- Scribe: Ryo Kajiwara ([@sylph01](https://github.com/sylph01)), Shinjiro Urata ([@aShinjiroUrata](https://github.com/aShinjiroUrata))
+  - Non-Japanese volunteers for scribe are always welcome ;-)
+- IRC: irc://irc.w3.org:6667/#httpslocal
+- IRC web client: http://irc.w3.org/?channels=#httpslocal
+- Remote participation: Sorry, but no speakerphone will be available in the meeting room.
+  - If you wish to join the meeting remotely, please leave your request in [the GitHub issue on this meeting](https://github.com/httpslocal/group/issues/1). Co-chairs will prepare something for remote participation if needed. 
 
 ## Agenda (TBD)
 
