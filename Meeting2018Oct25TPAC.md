@@ -8,7 +8,7 @@
 
 ## Logistics
 
-- Chair: Tatsuya Igarashi ([@igarashi50](https://github.com/igarashi50)), Daisuke Ajitomi ([@dajiaji](https://github.com/dajiaji))
+- Chairs: Tatsuya Igarashi ([@igarashi50](https://github.com/igarashi50)), Daisuke Ajitomi ([@dajiaji](https://github.com/dajiaji))
 - Scribe: Ryo Kajiwara ([@sylph01](https://github.com/sylph01)), Shinjiro Urata ([@aShinjiroUrata](https://github.com/aShinjiroUrata))
   - Non-Japanese volunteers for scribe are always welcome ;-)
 - IRC: irc://irc.w3.org:6667/#httpslocal
