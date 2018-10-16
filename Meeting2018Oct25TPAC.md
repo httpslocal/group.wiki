@@ -22,11 +22,13 @@ If you have any proposal, suggestion, or comment, please feel free to submit it 
 
 - 15:30-15:40: Welcome
 - 15:40-16:00: Recap on recent work: use cases and requirements [Presenter: Kajiwara-san ([@sylph01](https://github.com/sylph01))]
-- 16:00-17:00: Discussion on proposals [Presenters: Igarashi-san ([@igarashi50](https://github.com/igarashi50)), Ajitomi-san ([@dajiaji](https://github.com/dajiaji))]
+- 16:00-16:15: HTTPS in Local Network from the aspect of W3C WoT WG [Presenter: Michael McCool ([@mmccool](https://github.com/mmccool))]
+- 16:15-17:15: Review and Discussion on Proposals [Presenters: Igarashi-san ([@igarashi50](https://github.com/igarashi50)), Ajitomi-san ([@dajiaji](https://github.com/dajiaji))]
   - Brief summary of [META issues](https://github.com/httpslocal/proposals/issues?q=is%3Aissue+is%3Aopen+label%3Ameta)
+  - [proposals/issues/1](https://github.com/httpslocal/proposals/issues/1): Extended origins for non-unique names by Martin Thomson ([@martinthomson](https://github.com/martinthomson))
   - [proposals/issues/2](https://github.com/httpslocal/proposals/issues/2): A draft proposal for supporting local HTTPS communication by Daisuke Ajitomi ([@dajiaji](https://github.com/dajiaji))
   - Other proposals are to be added here
-- 17:00-17:10: Planning
-- 17:10-17:15: Wrap-up
-- 17:15-17:25: AOB
-- 17:25-17:30: Closing
+- 17:15-17:20: Planning
+- 17:20-17:25: Wrap-up
+- 17:25-17:30: AOB
+- 17:30: Closing
