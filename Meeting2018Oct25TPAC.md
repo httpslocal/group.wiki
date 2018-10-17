@@ -25,9 +25,10 @@ If you have any proposal, suggestion, or comment, please feel free to submit it 
 - 16:00-16:15: HTTPS in Local Network from the aspect of W3C WoT WG [Presenter: Michael McCool ([@mmccool](https://github.com/mmccool))]
 - 16:15-17:15: Review and Discussion on Proposals [Presenters: Igarashi-san ([@igarashi50](https://github.com/igarashi50)), Ajitomi-san ([@dajiaji](https://github.com/dajiaji))]
   - Brief summary of [META issues](https://github.com/httpslocal/proposals/issues?q=is%3Aissue+is%3Aopen+label%3Ameta)
+  - Publicly Trusted Cert. and Local Network Discovery
+by Tatsuya Igarashi ([@igarashi50](https://github.com/igarashi50))
   - [proposals/issues/1](https://github.com/httpslocal/proposals/issues/1): Extended origins for non-unique names by Martin Thomson ([@martinthomson](https://github.com/martinthomson))
   - [proposals/issues/2](https://github.com/httpslocal/proposals/issues/2): A draft proposal for supporting local HTTPS communication by Daisuke Ajitomi ([@dajiaji](https://github.com/dajiaji))
-  - Other proposals are to be added here
 - 17:15-17:20: Planning
 - 17:20-17:25: Wrap-up
 - 17:25-17:30: AOB
