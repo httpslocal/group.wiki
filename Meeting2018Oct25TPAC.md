@@ -16,7 +16,7 @@
 - Remote participation: Sorry, but no speakerphone will be available in the meeting room.
   - If you wish to join the meeting remotely, please leave your request in [the GitHub issue on this meeting](https://github.com/httpslocal/group/issues/1). Co-chairs will prepare something for remote participation if needed. 
 
-## Agenda (TBD)
+## Agenda
 
 If you have any proposal, suggestion, or comment, please feel free to submit it to [the GitHub issue on this meeting](https://github.com/httpslocal/group/issues/1).
 
