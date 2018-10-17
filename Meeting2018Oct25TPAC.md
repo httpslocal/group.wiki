@@ -29,7 +29,6 @@ If you have any proposal, suggestion, or comment, please feel free to submit it 
 by Tatsuya Igarashi ([@igarashi50](https://github.com/igarashi50))
   - [proposals/issues/1](https://github.com/httpslocal/proposals/issues/1): Extended origins for non-unique names by Martin Thomson ([@martinthomson](https://github.com/martinthomson))
   - [proposals/issues/2](https://github.com/httpslocal/proposals/issues/2): A draft proposal for supporting local HTTPS communication by Daisuke Ajitomi ([@dajiaji](https://github.com/dajiaji))
-- 17:15-17:20: Planning
-- 17:20-17:25: Wrap-up
+- 17:15-17:25: Wrap-up + Next Step
 - 17:25-17:30: AOB
 - 17:30: Closing
