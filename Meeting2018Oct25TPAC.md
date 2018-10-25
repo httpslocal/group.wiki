@@ -28,7 +28,7 @@ All Participants, many thanks for coming to our meeting!
 If you have any proposal, suggestion, or comment, please feel free to submit it to [the GitHub issue on this meeting](https://github.com/httpslocal/group/issues/1).
 
 - 15:30-15:40: Welcome
-- 15:40-16:00: Recap on recent work: use cases and requirements [Presenter: Kajiwara-san ([@sylph01](https://github.com/sylph01))]
+- 15:40-16:00: [Recap on Recent Work](https://github.com/httpslocal/group/blob/master/20181025_F2F_TPAC2018/1025_httpslocal_recap.pdf) [Presenter: Kajiwara-san ([@sylph01](https://github.com/sylph01))]
 - 16:00-16:15: HTTPS in Local Network from the aspect of W3C WoT WG [Presenter: Michael McCool ([@mmccool](https://github.com/mmccool))]
 - 16:15-17:15: Review and Discussion on Proposals [Presenters: Igarashi-san ([@igarashi50](https://github.com/igarashi50)), Ajitomi-san ([@dajiaji](https://github.com/dajiaji))]
   - Brief summary of [META issues](https://github.com/httpslocal/proposals/issues?q=is%3Aissue+is%3Aopen+label%3Ameta)
