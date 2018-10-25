@@ -30,5 +30,10 @@ by Tatsuya Igarashi ([@igarashi50](https://github.com/igarashi50))
   - [proposals/issues/1](https://github.com/httpslocal/proposals/issues/1): Extended origins for non-unique names by Martin Thomson ([@martinthomson](https://github.com/martinthomson))
   - [proposals/issues/2](https://github.com/httpslocal/proposals/issues/2): [A draft proposal for supporting local HTTPS without publicly trusted certificates](https://github.com/httpslocal/group/blob/master/20181025_F2F_TPAC2018/20181025.w3c-tpac.httpslocal.proposal.pdf) by Daisuke Ajitomi ([@dajiaji](https://github.com/dajiaji))
 - 17:15-17:25: Wrap-up + Next Step
+  - Community Report:
+    - Use Cases and Requirements: - Mar. 31, 2019?
+    - Draft Community Group Report – ?
+  - What is the next step?
+    - Telecon, F2F?
 - 17:25-17:30: AOB
 - 17:30: Closing
