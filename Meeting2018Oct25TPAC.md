@@ -1,5 +1,12 @@
 # First #httpslocal F2F Meeting at TPAC 2018
 
+All Participants, many thanks for coming to our meeting!
+
+## Minutes
+
+- [Minutes](https://httpslocal.github.io/group/20181025_F2F_TPAC2018/25-httpslocal-minutes.html)
+- [IRC log](https://www.w3.org/2018/10/25-httpslocal-irc)
+
 ## General Information
 
 - About TPAC: see [W3C TPAC 2018 homepage](https://www.w3.org/2018/10/TPAC/)
