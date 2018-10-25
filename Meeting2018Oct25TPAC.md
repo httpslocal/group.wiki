@@ -28,7 +28,7 @@ If you have any proposal, suggestion, or comment, please feel free to submit it 
   - [Publicly Trusted Cert. and Local Network Discovery](https://github.com/httpslocal/group/blob/master/20181025_F2F_TPAC2018/PubliclyTrustedCert_and_LocalNetworkDiscovery_W3C_TPAC2018.pdf)
 by Tatsuya Igarashi ([@igarashi50](https://github.com/igarashi50))
   - [proposals/issues/1](https://github.com/httpslocal/proposals/issues/1): Extended origins for non-unique names by Martin Thomson ([@martinthomson](https://github.com/martinthomson))
-  - [proposals/issues/2](https://github.com/httpslocal/proposals/issues/2): A draft proposal for supporting local HTTPS without publicly trusted certificates by Daisuke Ajitomi ([@dajiaji](https://github.com/dajiaji))
+  - [proposals/issues/2](https://github.com/httpslocal/proposals/issues/2): [A draft proposal for supporting local HTTPS without publicly trusted certificates](https://github.com/httpslocal/group/blob/master/20181025_F2F_TPAC2018/20181025.w3c-tpac.httpslocal.proposal.pdf) by Daisuke Ajitomi ([@dajiaji](https://github.com/dajiaji))
 - 17:15-17:25: Wrap-up + Next Step
 - 17:25-17:30: AOB
 - 17:30: Closing
