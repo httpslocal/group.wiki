@@ -1,5 +1,10 @@
 Page for httpslocal CG meeting for TPAC2019
 
+Date: 19 Sep 2019
+Time: 15:30-17:30
+Room: Kei, 3F (Maximum attendance: 20)
+GitHub: https://github.com/httpslocal
+
 Proposed Agenda
 1. Opening -- Yoneya
 2. CG Reports update -- Kajiwara
