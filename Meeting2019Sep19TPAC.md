@@ -4,6 +4,7 @@ Page for httpslocal CG meeting for TPAC2019
 * Time: 15:30-17:30
 * Room: Kei, 3F (Maximum attendance: 20)
 * GitHub: https://github.com/httpslocal
+* IRC:  #httpslocal
 
 Proposed Agenda
 1. Opening -- Yoneya
