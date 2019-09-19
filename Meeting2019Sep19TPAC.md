@@ -9,7 +9,7 @@ Page for httpslocal CG meeting for TPAC2019
 Proposed Agenda
 1. Opening -- Yoneya
 2. CG Reports update -- Kajiwara [[slides]](https://github.com/httpslocal/group/blob/master/20190919_F2F_TPAC2019/httpslocal-cg-report-progress.pdf)
-3. New work -- Ito
+3. New work -- Ito [[Reference]](https://httpslocal.github.io/proposals/#web-pki-approaches)
 4. Discussion
 5. Next step -- Ajitomi [[slides]](https://github.com/httpslocal/group/blob/master/20190919_F2F_TPAC2019/w3c_tpac_2019.future_work.pdf)
     - Future work/CG report schedule
