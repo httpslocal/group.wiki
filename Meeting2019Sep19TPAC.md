@@ -8,10 +8,10 @@ Page for httpslocal CG meeting for TPAC2019
 
 Proposed Agenda
 1. Opening -- Yoneya
-2. CG Reports update -- Kajiwara [[slides]](https://github.com/httpslocal/group/commit/065b2cc40b49bd70bd4cc3b2b218d84fa82a1f35#diff-8280628f5d9387024b73a2b40991abf0)
+2. CG Reports update -- Kajiwara [[slides]](https://github.com/httpslocal/group/blob/master/20190919_F2F_TPAC2019/httpslocal-cg-report-progress.pdf)
 3. Use case and requirements update -- Kajiwara
 4. New work -- Ito
 5. Discussion
-6. Next step -- Ajitomi
+6. Next step -- Ajitomi [[slides]](https://github.com/httpslocal/group/blob/master/20190919_F2F_TPAC2019/w3c_tpac_2019.future_work.pdf)
     - Future work/CG report schedule
 7. AOB/Closing remarks -- Yoneya
